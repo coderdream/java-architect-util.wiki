@@ -1,0 +1,3 @@
+Welcome to the java-architect-util wiki!
+
+1、[修改EA编码格式解决EA导入源代码乱码的问题或EA同开发工具编码同步的问题](https://blog.csdn.net/tianlong1569/article/details/97139667)
