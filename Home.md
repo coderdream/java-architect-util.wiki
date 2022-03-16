@@ -9,3 +9,6 @@ Welcome to the java-architect-util wiki!
 
 ### 多线程
 1. [Java中的ThreadLocal详解](https://www.cnblogs.com/fsmly/p/11020641.html)
+
+### 消息队列
+1. [Kafka学习之路 （一）Kafka的简介](https://www.cnblogs.com/qingyunzong/p/9004509.html)
