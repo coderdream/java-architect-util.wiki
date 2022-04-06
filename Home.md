@@ -19,3 +19,6 @@ Welcome to the java-architect-util wiki!
 1. [Kafka学习之路 （三）Kafka的高可用](https://www.cnblogs.com/qingyunzong/p/9004703.html)
 1. [Kafka学习之路 （四）Kafka的安装](https://www.cnblogs.com/qingyunzong/p/9005062.html)
 1. [Kafka学习之路 （五）Kafka在zookeeper中的存储](https://www.cnblogs.com/qingyunzong/p/9007107.html)
+
+### IDEA插件
+[intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0)
