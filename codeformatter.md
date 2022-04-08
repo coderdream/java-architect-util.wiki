@@ -1,3 +1,4 @@
+```
 <code_scheme name="IdeaJavaCodeFormatter5.0" version="1">
   <JavaCodeStyleSettings>
     <option name="ANNOTATION_PARAMETER_WRAP" value="1" />
@@ -93,3 +94,4 @@
     </indentOptions>
   </codeStyleSettings>
 </code_scheme>
+```
