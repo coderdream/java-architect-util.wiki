@@ -21,4 +21,4 @@ Welcome to the java-architect-util wiki!
 1. [Kafka学习之路 （五）Kafka在zookeeper中的存储](https://www.cnblogs.com/qingyunzong/p/9007107.html)
 
 ### IDEA插件
-[intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0)
+[intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0) intellij-plugin-save-actions-2.4.0.jar
