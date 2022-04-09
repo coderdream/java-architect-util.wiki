@@ -21,8 +21,8 @@ Welcome to the java-architect-util wiki!
 1. [Kafka学习之路 （五）Kafka在zookeeper中的存储](https://www.cnblogs.com/qingyunzong/p/9007107.html)
 
 ### 缓存
-[如何在ehcache.xml中使用本地ehcache.xsd文件](https://blog.csdn.net/weixin_37760377/article/details/82999946)
-[ehcache springboot_SpringBoot手动使用EhCache的方法示例](https://blog.csdn.net/weixin_39946274/article/details/110653224)
+1. [如何在ehcache.xml中使用本地ehcache.xsd文件](https://blog.csdn.net/weixin_37760377/article/details/82999946)
+1. [ehcache springboot_SpringBoot手动使用EhCache的方法示例](https://blog.csdn.net/weixin_39946274/article/details/110653224)
 
 
 ### IDEA插件
