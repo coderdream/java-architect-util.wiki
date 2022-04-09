@@ -1,8 +1,4 @@
 ```java
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2022-2022. All rights reserved.
- */
-
 package com.example.demo.jacksondemo.util;
 
 import com.example.demo.jacksondemo.data.User;
@@ -49,10 +45,6 @@ public class EhCacheUtil {
 ```
 
 ```java
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2022-2022. All rights reserved.
- */
-
 package com.example.demo.util;
 
 import com.example.demo.jacksondemo.util.EhCacheUtil;
