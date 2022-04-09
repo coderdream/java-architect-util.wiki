@@ -20,6 +20,11 @@ Welcome to the java-architect-util wiki!
 1. [Kafka学习之路 （四）Kafka的安装](https://www.cnblogs.com/qingyunzong/p/9005062.html)
 1. [Kafka学习之路 （五）Kafka在zookeeper中的存储](https://www.cnblogs.com/qingyunzong/p/9007107.html)
 
+### 缓存
+[如何在ehcache.xml中使用本地ehcache.xsd文件](https://blog.csdn.net/weixin_37760377/article/details/82999946)
+[ehcache springboot_SpringBoot手动使用EhCache的方法示例](https://blog.csdn.net/weixin_39946274/article/details/110653224)
+
+
 ### IDEA插件
 [intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0) intellij-plugin-save-actions-2.4.0.jar
 [Idea不识别java文件（类文件显示橙色）](https://blog.csdn.net/EndTheme_Xin/article/details/84189797)
