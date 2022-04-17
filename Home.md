@@ -30,6 +30,7 @@ Welcome to the java-architect-util wiki!
 ### IDEA插件
 1. [intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0) intellij-plugin-save-actions-2.4.0.jar
 1. [Idea不识别java文件（类文件显示橙色）](https://blog.csdn.net/EndTheme_Xin/article/details/84189797)
+1. [IDEA 中 显示 *.properties 为中文-如果不生效就去掉勾选再勾选](https://www.cnblogs.com/zbw911/p/6194087.html)
 
 ### Jacoco
 1. [Java代码覆盖率工具Jacoco上手指引](https://zhuanlan.zhihu.com/p/363864068)
