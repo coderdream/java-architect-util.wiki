@@ -8,13 +8,8 @@ Welcome to the java-architect-util wiki!
 1. [notepad++ 查找、替换、添加](https://blog.csdn.net/gdali/article/details/57075299) 示例：查找目标输入【 "\r\n        + "】，查找模式选【扩展】，效果：替换第一行引号加回车加换行，第二行两个Tab加+加空格加引号
 1. [PostgreSQL 数组类型](https://www.cnblogs.com/ryanzheng/p/9610182.html)
 ```sql
-SELECT
-	array_to_string(array_append(string_to_array('355289048853553152,355289320250187776', ','),  cast(pp.id AS TEXT)), ','),
-	pp.id
-FROM
-	pdm_bom pp
-WHERE
-	pp.id IN (355289385106710529, 356821642863448064);
+SELECT array_to_string(array_append(string_to_array('355289048853553152,355289320250187776',','),CAST (pp.ID AS TEXT)),','),
+pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 ```
 
 1. [No operator matches the given name and argument type(s). You might need to add explicit type casts.](https://blog.csdn.net/qq_38516799/article/details/100935622)
