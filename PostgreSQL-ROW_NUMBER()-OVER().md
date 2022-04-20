@@ -40,7 +40,7 @@ SELECT *,ROW_NUMBER () OVER (PARTITION BY course ORDER BY score DESC) rn FROM st
 ```
 
 * 4. 每个科目的最低分也是一样的
-```
+```sql
 SELECT * FROM (
 SELECT *,ROW_NUMBER () OVER (PARTITION BY course ORDER BY score) rn FROM student) T WHERE rn=1;
 ```
