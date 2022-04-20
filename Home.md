@@ -35,6 +35,7 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 
 ### 网络协议
 1. [udp如何实现可靠性传输？](https://blog.csdn.net/pangyemeng/article/details/50387078)
+1. [https://www.cnblogs.com/nolaaaaa/p/8824238.html](https://www.cnblogs.com/nolaaaaa/p/8824238.html)
 
 ### IDEA插件
 1. [intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0) intellij-plugin-save-actions-2.4.0.jar
