@@ -21,6 +21,7 @@ INSERT INTO student (NAME,course,score) VALUES ('黎明','数学',65);
 INSERT INTO student (NAME,course,score) VALUES ('黎明','外语',95);
 INSERT INTO student (NAME,course,score) VALUES ('黎明','物理',90);
 INSERT INTO student (NAME,course,score) VALUES ('黎明','化学',78);
+```
 
 * 1. 根据分数排序
 ```sq.
