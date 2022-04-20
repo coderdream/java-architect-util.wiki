@@ -6,6 +6,7 @@ Welcome to the java-architect-util wiki!
 1. [新特性stream进行List去重](https://blog.csdn.net/bj_chengrong/article/details/111235273)
 1. [2021版idea，官方获取长期免费使用资格](https://zhuanlan.zhihu.com/p/365842451)
 1. [notepad++ 查找、替换、添加](https://blog.csdn.net/gdali/article/details/57075299) 示例：查找目标输入【 "\r\n        + "】，查找模式选【扩展】，效果：替换第一行引号加回车加换行，第二行两个Tab加+加空格加引号
+1. [PostgreSQL ROW_NUMBER() OVER()](https://blog.csdn.net/luojinbai/article/details/45078809)
 1. [PostgreSQL 数组类型](https://www.cnblogs.com/ryanzheng/p/9610182.html)
 ```sql
 SELECT array_to_string(array_append(string_to_array('355289048853553152,355289320250187776',','),CAST (pp.ID AS TEXT)),','),
