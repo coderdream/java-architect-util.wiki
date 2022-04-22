@@ -158,3 +158,17 @@ class ShortLinkApplicationTests {
 ```
 
 
+* console
+```shell
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:5wnn1864241.net5838423, shortLinkCode: 32nAlN
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:2wnn1322328.net7225481, shortLinkCode: 3KZhnP
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:4wnn9242086.net4457304, shortLinkCode: 3XKScS
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:1wnn4014312.net2785519, shortLinkCode: rUM9c
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:4wnn2322993.net7829762, shortLinkCode: 2kzCms
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:7wnn7949099.net259399, shortLinkCode: 2s86QC
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:9wnn8004146.net8011068, shortLinkCode: 1Yh3Sa
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:3wnn5193536.net3264024, shortLinkCode: 3PWuTG
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:8wnn7042053.net208463, shortLinkCode: 1qm0D7
+2022-04-22 16:50:02.819  INFO 50956 --- [           main] c.coderdream.ShortLinkApplicationTests   : originalUrl:4wnn5769328.net4013458, shortLinkCode: 2gyJWp
+
+```
