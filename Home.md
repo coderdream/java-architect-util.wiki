@@ -39,6 +39,10 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 1. [udp如何实现可靠性传输？](https://blog.csdn.net/pangyemeng/article/details/50387078)
 1. [https://www.cnblogs.com/nolaaaaa/p/8824238.html](https://www.cnblogs.com/nolaaaaa/p/8824238.html)
 
+### 测试
+1. [全栈性能测试修炼宝典：JMeter实战 完整pdf扫描版 [94MB]](https://www.jb51.net/books/581386.html)
+1. [零成本实现WEB性能测试(基于APACHE JMETER) PDF 扫描版[32M]](https://www.jb51.net/books/92529.html)
+
 ### IDEA插件
 1. [intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0) intellij-plugin-save-actions-2.4.0.jar
 1. [Idea不识别java文件（类文件显示橙色）](https://blog.csdn.net/EndTheme_Xin/article/details/84189797)
