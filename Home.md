@@ -16,7 +16,9 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 
 1. [No operator matches the given name and argument type(s). You might need to add explicit type casts.](https://blog.csdn.net/qq_38516799/article/details/100935622)
 
-
+### 数据库
+1. [com.mysql.jdbc.exceptions.jdbc4.MySQLNonTransientConnectionException异常解决方法](https://blog.csdn.net/q1406689423/article/details/89845338)
+1. [注意mysql-connector-java的版本8.0.20，5.x的会报错]()
 
 ### 多线程
 1. [Java中的ThreadLocal详解](https://www.cnblogs.com/fsmly/p/11020641.html)
