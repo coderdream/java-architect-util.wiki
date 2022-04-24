@@ -31,6 +31,11 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 1. [Kafka学习之路 （四）Kafka的安装](https://www.cnblogs.com/qingyunzong/p/9005062.html)
 1. [Kafka学习之路 （五）Kafka在zookeeper中的存储](https://www.cnblogs.com/qingyunzong/p/9007107.html)
 
+
+### ZooKeeper
+1. [ZooKeeper下载安装（Windows版本）](https://blog.csdn.net/ring300/article/details/80446918)
+1. [ZooKeeper启动错误：ZooKeeper audit is disabled](https://blog.csdn.net/qq_43472877/article/details/111177298)
+
 ### 缓存
 1. [如何在ehcache.xml中使用本地ehcache.xsd文件](https://blog.csdn.net/weixin_37760377/article/details/82999946)
 1. [ehcache springboot_SpringBoot手动使用EhCache的方法示例](https://blog.csdn.net/weixin_39946274/article/details/110653224)
