@@ -50,6 +50,14 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 1. [全栈性能测试修炼宝典：JMeter实战 完整pdf扫描版 [94MB]](https://www.jb51.net/books/581386.html)
 1. [零成本实现WEB性能测试(基于APACHE JMETER) PDF 扫描版[32M]](https://www.jb51.net/books/92529.html)
 1. [小菠萝测试笔记](https://www.cnblogs.com/poloyy/category/1746599.html)
+1. [将jmeter响应结果数据保存到本地文件](https://blog.csdn.net/qq_37405087/article/details/113650734)
+
+#### Jmeter的HTTP请求参数
+```
+URL：http://localhost:8088/api/v1/link/short?longLink=http://www.baidu.com
+名称：longLink
+值：http://www.baidu.com/${str}-${__Random(100000,999999)}
+```
 
 ### IDEA插件
 1. [intellij-plugin-save-actions](https://github.com/dubreuia/intellij-plugin-save-actions/releases/tag/v2.4.0) intellij-plugin-save-actions-2.4.0.jar
