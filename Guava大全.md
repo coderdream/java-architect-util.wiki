@@ -7,3 +7,6 @@
 1. [Caffeine源码解读-缓存过期淘汰相关算法](https://www.51cto.com/article/671473.html)
 1. [Guava Cache （一）之入门使用](https://pilgrim.blog.csdn.net/article/details/116890525)
 1. [Guava Cache （二）之淘汰删除策略](https://blog.csdn.net/weixin_38361347/article/details/116892103)
+1. [Guava Cache内存缓存使用实践-定时异步刷新及简单抽象封装](https://blog.csdn.net/u012859681/article/details/75220605)
+1. [Guava Cache：缓存的回收、刷新和统计](https://glory.blog.csdn.net/article/details/80976161)
+1. [Guava Cache 数据变化实现回调的监听器RemovalListener](https://blog.csdn.net/zhangjikuan/article/details/76408578)
