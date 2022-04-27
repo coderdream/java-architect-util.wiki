@@ -10,3 +10,5 @@
 1. [Guava Cache内存缓存使用实践-定时异步刷新及简单抽象封装](https://blog.csdn.net/u012859681/article/details/75220605)
 1. [Guava Cache：缓存的回收、刷新和统计](https://glory.blog.csdn.net/article/details/80976161)
 1. [Guava Cache 数据变化实现回调的监听器RemovalListener](https://blog.csdn.net/zhangjikuan/article/details/76408578)
+1. [Guava | 缓存 与 Redis](https://www.jianshu.com/p/b3c10fcdbf0f?mType=Group)
+1. [Guava LoadingCache用法](https://blog.csdn.net/bitcarmanlee/article/details/106502697)
