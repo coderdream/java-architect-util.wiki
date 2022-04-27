@@ -50,6 +50,8 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 1. [全栈性能测试修炼宝典：JMeter实战 完整pdf扫描版 [94MB]](https://www.jb51.net/books/581386.html)
 1. [零成本实现WEB性能测试(基于APACHE JMETER) PDF 扫描版[32M]](https://www.jb51.net/books/92529.html)
 1. [小菠萝测试笔记](https://www.cnblogs.com/poloyy/category/1746599.html)
+1. [Jmeter接口测试之案例实战](https://www.cnblogs.com/balllyh/p/9474372.html)
+1. [jmeter ---实战（详解）](https://blog.51cto.com/u_13693838/2378720)
 1. [jforum3](https://github.com/CoderDream/jforum3)
 1. [JForum论坛安装以及部署](https://blog.csdn.net/jhyfugug/article/details/79467369)
 1. [将jmeter响应结果数据保存到本地文件](https://blog.csdn.net/qq_37405087/article/details/113650734)
