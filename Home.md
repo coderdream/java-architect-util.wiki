@@ -68,6 +68,7 @@ URL：http://localhost:8088/api/v1/link/short?longLink=http://www.baidu.com
 1. [Idea不识别java文件（类文件显示橙色）](https://blog.csdn.net/EndTheme_Xin/article/details/84189797)
 1. [IDEA 中 显示 *.properties 为中文-如果不生效就去掉勾选再勾选](https://www.cnblogs.com/zbw911/p/6194087.html)
 1. [IDEA的target文件夹不见了怎么调出来(删掉target文件夹)](https://blog.csdn.net/xtho62/article/details/118643103)
+1. [IDEA解决@Slf4j中log报红](https://blog.csdn.net/weixin_43707759/article/details/118215226)
 
 ### Jacoco
 1. [Java代码覆盖率工具Jacoco上手指引](https://zhuanlan.zhihu.com/p/363864068)
