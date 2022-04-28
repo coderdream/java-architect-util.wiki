@@ -16,6 +16,17 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 
 1. [No operator matches the given name and argument type(s). You might need to add explicit type casts.](https://blog.csdn.net/qq_38516799/article/details/100935622)
 
+
+
+### Java基础
+1. [for与foreach的区别，看这里还是蛮好理解的](https://blog.csdn.net/qq_40521656/article/details/90749927)
+```
+1、for与foreach都可以遍历数组/集合，不过for则在较复杂的循环中效率更高。
+2、foreach不可以删除/修改集合元素，而for可以
+3、foreach和for都可以修改元素里面的属性
+所以相比较下来for循环更为灵活。
+```
+
 ### 数据库
 1. [com.mysql.jdbc.exceptions.jdbc4.MySQLNonTransientConnectionException异常解决方法](https://blog.csdn.net/q1406689423/article/details/89845338)
 1. [注意mysql-connector-java的版本8.0.20，5.x的会报错]()
