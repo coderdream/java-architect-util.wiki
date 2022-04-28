@@ -13,3 +13,101 @@
 1. [Guava | 缓存 与 Redis](https://www.jianshu.com/p/b3c10fcdbf0f?mType=Group)
 1. [Guava LoadingCache用法](https://blog.csdn.net/bitcarmanlee/article/details/106502697)
 1. [GuavaCache简介（一）_done_20220428](https://blog.csdn.net/guozebo/article/details/51590517)
+
+
+
+
+### GuavaCache简介（一）
+
+```
+通过分析发现：
+（1）缓存项<1,"Hi">的存活时间是5秒，但经过5秒后并没有被清除，因为还是size=1
+（2）发生写操作cache.put(2, "bbb")后，缓存项<1,"Hi">被清除，因为size=1，而不是size=2
+（3）发生读操作cache.getIfPresent(1)后，缓存项<2,"bbb">没有被清除，因为还是size=1，看来读操作确实不一定会发生清除
+（4）发生读操作cache.getIfPresent(2)后，缓存项<2,"bbb">被清除，因为读的key就是2
+```
+
+
+```java
+package com.example.demo.guava;
+
+import com.google.common.cache.Cache;
+import com.google.common.cache.CacheBuilder;
+import com.google.common.cache.RemovalListener;
+import com.google.common.cache.RemovalNotification;
+
+import org.junit.Test;
+
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+import java.util.concurrent.TimeUnit;
+
+public class GuavaCacheServiceTest {
+    // 设置cache中的数据在写入之后的存活时间为5秒
+    static Cache<Integer, String> cache = CacheBuilder.newBuilder().expireAfterWrite(5, TimeUnit.SECONDS).build();
+    //static Cache<Integer, String> cache = CacheBuilder.newBuilder().initialCapacity(10).expireAfterWrite(50, TimeUnit.SECONDS).build();
+
+    @Test
+    public void test1() throws Exception {
+        // 监控 Cache 大小，2秒刷新一次
+        new Thread() {
+            public void run() {
+                while (true) {
+                    SimpleDateFormat simpleDateFormat = new SimpleDateFormat("HH:mm:ss");
+                    System.out.println(simpleDateFormat.format(new Date()) + " size: " + cache.size());
+                    try {
+                        Thread.sleep(2000);
+                    } catch (InterruptedException e) {
+                        e.printStackTrace();;
+                    }
+                }
+            };
+        }.start();
+
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("HH:mm:ss");
+        cache.put(1, "Hi");
+        System.out.println("write key:1, value: " + cache.getIfPresent(1));
+
+        // 休眠10秒
+        Thread.sleep(10000);
+        // when write, key:1 clear -》10秒过后，有新的数据插入，数据1才在这里清除
+        cache.put(2, "bbb");
+        System.out.println("write key:2, value: " + cache.getIfPresent(2));
+
+        // 休眠10秒
+        Thread.sleep(10000);
+        // when read other key, key:2 do not clear 
+        System.out.println(simpleDateFormat.format(new Date()) +  " after write key:1, value: " + cache.getIfPresent(1));
+        Thread.sleep(2000);
+        // when read same key, key:2 clear
+        System.out.println(simpleDateFormat.format(new Date()) +  " final key:2, value: " + cache.getIfPresent(2));
+    }
+
+}
+```
+
+* 输出
+```shell
+com.intellij.rt.junit.JUnitStarter -ideVersion5 -junit4 com.example.demo.guava.GuavaCacheServiceTest,test1
+11:39:26 size: 0
+write key:1, value: Hi
+11:39:28 size: 1
+11:39:30 size: 1
+11:39:32 size: 1
+11:39:34 size: 1
+write key:2, value: bbb
+11:39:36 size: 1
+11:39:38 size: 1
+11:39:40 size: 1
+11:39:42 size: 1
+11:39:44 size: 1
+11:39:46after write key:1, value: null
+11:39:46 size: 1
+11:39:48final key:2, value: null
+
+Process finished with exit code 0
+```
+
+
