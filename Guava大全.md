@@ -14,7 +14,8 @@
 1. [Guava LoadingCache用法](https://blog.csdn.net/bitcarmanlee/article/details/106502697)
 1. [GuavaCache简介（一）_done_20220428](https://blog.csdn.net/guozebo/article/details/51590517)
 
-
+### 布隆过滤器
+1. [Google Guava 中布隆过滤器的介绍和使用](https://www.cnblogs.com/weisenz/p/4347508.html)
 
 
 ### GuavaCache简介（一）
