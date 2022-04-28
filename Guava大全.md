@@ -12,3 +12,4 @@
 1. [Guava Cache 数据变化实现回调的监听器RemovalListener](https://blog.csdn.net/zhangjikuan/article/details/76408578)
 1. [Guava | 缓存 与 Redis](https://www.jianshu.com/p/b3c10fcdbf0f?mType=Group)
 1. [Guava LoadingCache用法](https://blog.csdn.net/bitcarmanlee/article/details/106502697)
+1. [GuavaCache简介（一）_done_20220428](https://blog.csdn.net/guozebo/article/details/51590517)
