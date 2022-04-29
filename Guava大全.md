@@ -16,7 +16,42 @@
 
 ### 布隆过滤器
 1. [Google Guava 中布隆过滤器的介绍和使用](https://www.cnblogs.com/weisenz/p/4347508.html)
+1. [布隆过滤器误判怎么办为什么会_最牛一篇布隆过滤器详解，布隆过滤器使用原理...](https://blog.csdn.net/weixin_42393929/article/details/112438183)
 
+
+```java
+/**
+ * 预计要插入多少数据
+ */
+private static int size = 1000000;
+
+/**
+ * 期望的误判率
+ */
+private static double fpp = 0.01;
+
+/**
+ * 布隆过滤器
+ */
+private static BloomFilter<Integer> bloomFilter = BloomFilter.create(Funnels.integerFunnel(), size, fpp);
+
+@Test
+public void test5() {
+    // 插入10万样本数据
+    for (int i = 0; i < size; i++) {
+        bloomFilter.put(i);
+    }
+    // 用另外十万测试数据，测试误判率
+    int count = 0;
+    for (int i = size; i < size + 100000; i++) {
+        if (bloomFilter.mightContain(i)) {
+            count++;
+            System.out.println(i + "误判了");
+        }
+    }
+    System.out.println("总共的误判数:" + count);
+}
+```
 
 ### GuavaCache简介（一）
 
