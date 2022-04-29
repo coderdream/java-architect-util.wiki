@@ -31,6 +31,7 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 
 ### 日志
 1. [logback（四）： 输出日志到不同文件](https://blog.csdn.net/qq_2300688967/article/details/82430292)
+1.[logback 中文显示乱码问题,设置utf-8格式](https://blog.csdn.net/kyfxing/article/details/96174417)
 
 ### 数据库
 1. [com.mysql.jdbc.exceptions.jdbc4.MySQLNonTransientConnectionException异常解决方法](https://blog.csdn.net/q1406689423/article/details/89845338)
