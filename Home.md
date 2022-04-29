@@ -26,6 +26,9 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 3、foreach和for都可以修改元素里面的属性
 所以相比较下来for循环更为灵活。
 ```
+### JVM
+1. [十种JVM内存溢出的情况，你碰到过几种？](https://segmentfault.com/a/1190000017226359)
+
 
 ### 数据库
 1. [com.mysql.jdbc.exceptions.jdbc4.MySQLNonTransientConnectionException异常解决方法](https://blog.csdn.net/q1406689423/article/details/89845338)
