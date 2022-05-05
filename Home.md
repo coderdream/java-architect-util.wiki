@@ -28,6 +28,8 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 ```
 ### JVM
 1. [十种JVM内存溢出的情况，你碰到过几种？](https://segmentfault.com/a/1190000017226359)
+1. [IDEA中VM options参数设置和说明](https://blog.csdn.net/WZH577/article/details/109624494)
+1. [JVM系列之常用参数的查看和设置](https://blog.csdn.net/WZH577/article/details/109562786)
 
 ### 日志
 1. [logback（四）： 输出日志到不同文件](https://blog.csdn.net/qq_2300688967/article/details/82430292)
