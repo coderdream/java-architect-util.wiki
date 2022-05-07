@@ -251,3 +251,85 @@ public class RandomStringGenerator {
 }
 
 ```
+
+```java
+package com.example.demo.self;
+
+import org.junit.Test;
+
+import java.util.LinkedHashMap;
+
+/**
+ * @author zhaodaowen
+ * @see <a href="http://www.roadjava.com">乐之者java</a>
+ */
+public class DemoTest {
+
+    /**
+     * 给定数组[1,2,3,4,5],数组的值为任意整数，包括0和负数，也可能相同，如多个0
+     * index为0，输出2*3*4*5;
+     * index为1，输出1*3*4*5;
+     * index为2，输出1*2*4*5;
+     * index为3，输出1*2*3*5;
+     * index为4，输出1*2*3*4;
+     * 时间复杂度为O(n)，不能为O(n^2)
+     */
+    @Test
+    public void test1() {
+        Integer[] numbers = new Integer[5];
+        numbers[0] = 0;
+        numbers[1] = 2;
+        numbers[2] = 3;
+        numbers[3] = 4;
+        numbers[4] = 5;
+
+        Integer[] multiSum = new Integer[5];
+        int result = 1;
+        int zeroCount = 1;
+        // for (int i = 0; i < 5; i++) {
+        //     multi[i] =
+        // }
+
+        Integer[] resultNumbers = new Integer[5];
+        for (int i = 0; i < 5; i++) {
+            if (numbers[i] == 0) {
+                resultNumbers[i] = result;
+            } else {
+                resultNumbers[i] = result / numbers[i];
+            }
+        }
+
+        for (int i = 0; i < 5; i++) {
+            System.out.println(resultNumbers[i]);
+        }
+    }
+
+    /**
+     * 如何 JAVA不使用中间变量，实现两个数的交换
+     */
+    @Test
+    public void test2() {
+        int x = 10;
+        int y = 15;
+        System.out.println("x=" + x + ";y=" + y);
+        x = x^y;
+        y = x^y;
+        x = x^y;
+
+        System.out.println("x=" + x + ";y=" + y);
+    }
+
+    @Test
+    public void test3() {
+        int x = 10;
+        int y = 15;
+        System.out.println("x=" + x + ";y=" + y);
+        x = x + y;
+        y = x - y;
+        x = x - y;
+
+        System.out.println("x=" + x + ";y=" + y);
+    }
+}
+
+```
