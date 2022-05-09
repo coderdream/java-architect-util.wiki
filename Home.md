@@ -94,3 +94,6 @@ URL：http://localhost:8088/api/v1/link/short?longLink=http://www.baidu.com
 
 ### 数据结构与算法
 1. [图论相关性质和结论整理](https://www.cnblogs.com/Ax-Dea/p/14655236.html)
+
+### GitHub
+1. [github的pull Request使用](https://www.cnblogs.com/eyunhua/p/8433193.html)
