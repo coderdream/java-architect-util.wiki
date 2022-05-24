@@ -38,6 +38,7 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 ### 数据库
 1. [com.mysql.jdbc.exceptions.jdbc4.MySQLNonTransientConnectionException异常解决方法](https://blog.csdn.net/q1406689423/article/details/89845338)
 1. [注意mysql-connector-java的版本8.0.20，5.x的会报错]()
+1. [mysql-8.0.28-winx64.zip安装配置方法图文教程(windows 64位)](https://blog.csdn.net/weixin_47153009/article/details/123070440)
 
 ### 多线程
 1. [Java中的ThreadLocal详解](https://www.cnblogs.com/fsmly/p/11020641.html)
