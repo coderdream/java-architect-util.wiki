@@ -40,6 +40,7 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 1. [注意mysql-connector-java的版本8.0.20，5.x的会报错]()
 1. [mysql-8.0.28-winx64.zip安装配置方法图文教程(windows 64位)](https://blog.csdn.net/weixin_47153009/article/details/123070440)
 1. [mysql-8.0.29-winx64.zip下载地址](https://cdn.mysql.com//Downloads/MySQL-8.0/mysql-8.0.29-winx64.zip)
+1. [DBeaver 22.0 最新全系列版本激活破解，亲测可用~](https://cmsblogs.cn/3904.html)
 
 ### 多线程
 1. [Java中的ThreadLocal详解](https://www.cnblogs.com/fsmly/p/11020641.html)
