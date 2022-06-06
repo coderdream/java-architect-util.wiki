@@ -26,6 +26,12 @@ pp.ID FROM pdm_bom pp WHERE pp.ID IN (355289385106710529,356821642863448064);
 3、foreach和for都可以修改元素里面的属性
 所以相比较下来for循环更为灵活。
 ```
+
+1. [数组中最长连续正数或负数子序列](https://github.com/CoderDream/java-architect-util/wiki/JAVA-%E6%95%B0%E7%BB%84%E4%B8%AD%E6%9C%80%E9%95%BF%E8%BF%9E%E7%BB%AD%E6%AD%A3%E6%95%B0%E6%88%96%E8%B4%9F%E6%95%B0%E5%AD%90%E5%BA%8F%E5%88%97)
+
+
+
+
 ### JVM
 1. [十种JVM内存溢出的情况，你碰到过几种？](https://segmentfault.com/a/1190000017226359)
 1. [IDEA中VM options参数设置和说明](https://blog.csdn.net/WZH577/article/details/109624494)
