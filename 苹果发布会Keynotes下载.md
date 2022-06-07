@@ -182,6 +182,13 @@ public class HttpURLConnectionUtil {
 
 ```
 
-获取苹果发布会字幕地址：
+### 获取苹果发布会字幕地址：
+
+* 1、打开url：https://www.apple.com/apple-events/
+* 2、开始播放，选择字幕【中文】或者【英文】
+* 3、F12打开源代码面板，或者页面空白处点右键，选择查看源代码
+* 4、选择【Network】面板；
+* 5、查看zh_1.webvtt的请求
+* 6、查看 Headers 的 Request URL，调用方式是 GET
 
 ![](https://github.com/CoderDream/java-architect-util/blob/81ea253275bb2718d672b048fdd4ddca48c9cf97/aliyun-spring-boot-web-http/images/wwdc.png)
